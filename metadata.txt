@@ -1,0 +1,19 @@
+[general]
+name=Busca de Empresas (Mobiliário)
+qgisMinimumVersion=3.0
+description=Busca de empresas no cadastro mobiliário, visualização em tabela e consulta interativa no mapa.
+version=1.0.0
+author=Hadler Stevanatto
+email=hstevanatto@valinhos.sp.gov.br
+about=Plugin para busca e consulta interativa de empresas em condomínios e lotes.
+
+tracker=https://github.com/SF-viabilidade/QGIS_plugin_Busca_Empresas/issues
+repository=https://github.com/SF-viabilidade/QGIS_plugin_Busca_Empresas
+homepage=https://github.com/SF-viabilidade/QGIS_plugin_Busca_Empresas
+
+tags=empresas, mobiliario, cadastro, busca, prefeitura, fazenda
+category=Vector
+
+icon=icon.png
+experimental=False
+deprecated=False
